@@ -1,0 +1,27 @@
+# Backend
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+
+# Android
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+*.apk
+*.aab
+*.jks
+*.keystore
+captures/
+.externalNativeBuild/
+.cxx/
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
